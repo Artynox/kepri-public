@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "version": "2026.12.07",
+  "publie_le": "2026-12-07",
+  "note": "Données de référence de Kepri, signées à part du code. Chaque valeur : source officielle, date d'effet, bornes.",
+  "valeurs": {
+    "livret_a": {
+      "nom": "Livret A",
+      "valeur": 1.7,
+      "unite": "%",
+      "depuis": "2026-08-01",
+      "min": 0,
+      "max": 10,
+      "sensible": true,
+      "sources": [
+        "https://www.service-public.gouv.fr/particuliers/actualites/A15818",
+        "https://www.info.gouv.fr/actualite/augmentation-du-taux-du-livret-a-a-compter-du-1er-aout-2026"
+      ]
+    },
+    "ldds": {
+      "nom": "LDDS",
+      "valeur": 1.7,
+      "unite": "%",
+      "depuis": "2026-08-01",
+      "min": 0,
+      "max": 10,
+      "sensible": true,
+      "sources": [
+        "https://www.service-public.gouv.fr/particuliers/actualites/A15818",
+        "https://www.info.gouv.fr/actualite/augmentation-du-taux-du-livret-a-a-compter-du-1er-aout-2026"
+      ]
+    },
+    "lep": {
+      "nom": "LEP",
+      "valeur": 2.5,
+      "unite": "%",
+      "depuis": "2026-08-01",
+      "min": 0,
+      "max": 10,
+      "sensible": true,
+      "sources": [
+        "https://www.service-public.gouv.fr/particuliers/actualites/A15818",
+        "https://www.info.gouv.fr/actualite/augmentation-du-taux-du-livret-a-a-compter-du-1er-aout-2026"
+      ]
+    },
+    "cel": {
+      "nom": "CEL",
+      "valeur": 1.25,
+      "unite": "%",
+      "depuis": "2026-08-01",
+      "min": 0,
+      "max": 10,
+      "sensible": true,
+      "sources": [
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F16136"
+      ]
+    },
+    "pel": {
+      "nom": "PEL ouvert en 2026",
+      "valeur": 2.0,
+      "unite": "%",
+      "depuis": "2026-01-01",
+      "min": 0,
+      "max": 10,
+      "sensible": true,
+      "sources": [
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F16140"
+      ]
+    }
+  }
+}

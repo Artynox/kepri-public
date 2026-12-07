@@ -1,0 +1,131 @@
+{
+ "maj": "28/11/2026",
+ "groupes": [
+  {
+   "nom": "Épargne réglementée",
+   "icone": "livret",
+   "lignes": [
+    [
+     "Livret A et LDDS",
+     1.7,
+     "Depuis le 1er août 2026. Net d'impôt.",
+     "service-public.gouv.fr"
+    ],
+    [
+     "LEP",
+     2.5,
+     "Depuis le 1er août 2026, sous conditions de revenus.",
+     "service-public.gouv.fr"
+    ],
+    [
+     "Livret Jeune (minimum)",
+     1.7,
+     "Au moins le Livret A. Relevé d'août 2026 : CIC et Crédit Mutuel 3,75 %, LCL 2,70 %, CCF 4 % (promotion jusqu'au 31/01/2027).",
+     "economie.gouv.fr, Selectra"
+    ],
+    [
+     "CEL",
+     1.25,
+     "Brut, imposable.",
+     "service-public.gouv.fr"
+    ],
+    [
+     "PEL ouvert en 2026",
+     2.0,
+     "Brut, fixé à l'ouverture pour toute la durée du plan.",
+     "service-public.gouv.fr"
+    ]
+   ]
+  },
+  {
+   "nom": "Banques centrales dans le monde",
+   "icone": "banque",
+   "lignes": [
+    [
+     "BCE : taux de dépôt",
+     2.5,
+     "Relevé de 0,25 point le 10 septembre 2026, inchangé le 29 octobre. Prochaine décision en décembre.",
+     "BCE, Banque de France"
+    ],
+    [
+     "Fed (États-Unis)",
+     "3,75 - 4,00",
+     "Fourchette maintenue le 28 octobre 2026. Prochaine décision le 9 décembre 2026.",
+     "Fed, presse"
+    ]
+   ]
+  },
+  {
+   "nom": "Crédit immobilier en France",
+   "icone": "immo",
+   "lignes": [
+    [
+     "Taux moyen sur 15 ans",
+     3.5,
+     "Novembre 2026, hors assurance, après négociation.",
+     "Meilleurtaux"
+    ],
+    [
+     "Taux moyen sur 20 ans",
+     3.7,
+     "Novembre 2026 (3,75 % chez Pretto).",
+     "Meilleurtaux, Pretto"
+    ],
+    [
+     "Taux moyen sur 25 ans",
+     3.8,
+     "Novembre 2026.",
+     "Meilleurtaux"
+    ],
+    [
+     "Taux d'usure 20 ans et plus",
+     5.4,
+     "TAEG maximal autorisé (intérêts + assurance + frais) du 1er octobre au 31 décembre 2026.",
+     "Banque de France"
+    ],
+    [
+     "Taux d'usure 10 à 20 ans",
+     4.68,
+     "Du 1er octobre au 31 décembre 2026.",
+     "Banque de France"
+    ],
+    [
+     "Taux d'usure moins de 10 ans",
+     4.09,
+     "Du 1er octobre au 31 décembre 2026.",
+     "Banque de France"
+    ]
+   ]
+  },
+  {
+   "nom": "Fiscalité des placements",
+   "icone": "impot",
+   "lignes": [
+    [
+     "Flat tax (PFU)",
+     31.4,
+     "Depuis le 1er janvier 2026 : 12,8 % d'impôt + 18,6 % de prélèvements sociaux. Comptes-titres, livrets bancaires, PEA avant 5 ans.",
+     "economie.gouv.fr"
+    ],
+    [
+     "PEA après 5 ans",
+     18.6,
+     "Plus d'impôt sur le revenu, seulement les prélèvements sociaux sur les gains.",
+     "actu-juridique.fr"
+    ],
+    [
+     "Assurance-vie (prélèvements sociaux)",
+     17.2,
+     "Pas touchée par la hausse de 2026 : 30 % au total avant 8 ans, puis 7,5 % d'impôt après l'abattement de 4 600 €.",
+     "Selectra, Goodvest"
+    ],
+    [
+     "PEL et CEL (prélèvements sociaux)",
+     17.2,
+     "Restent à 17,2 % : 30 % au total avec la flat tax.",
+     "Indy"
+    ]
+   ]
+  }
+ ]
+}

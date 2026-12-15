@@ -1,5 +1,5 @@
 {
- "maj": "28/11/2026",
+ "maj": "15/12/2026",
  "groupes": [
   {
    "nom": "Épargne réglementée",
@@ -14,7 +14,7 @@
     [
      "LEP",
      2.5,
-     "Depuis le 1er août 2026, sous conditions de revenus.",
+     "2,5 % depuis le 1er février 2026, maintenu le 1er août. Sous conditions de revenus.",
      "service-public.gouv.fr"
     ],
     [
@@ -49,8 +49,8 @@
     ],
     [
      "Fed (États-Unis)",
-     "3,75 - 4,00",
-     "Fourchette maintenue le 28 octobre 2026. Prochaine décision le 9 décembre 2026.",
+     "4,00 - 4,25",
+     "Hausse de 0,25 point le 9 décembre 2026. Prochaine décision les 26 et 27 janvier 2027.",
      "Fed, presse"
     ]
    ]
